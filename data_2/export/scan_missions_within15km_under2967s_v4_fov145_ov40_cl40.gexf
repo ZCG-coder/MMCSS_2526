@@ -1,0 +1,1109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-03-02">
+    <creator>NetworkX 3.6.1</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="9" title="kind" type="string" />
+      <attribute id="10" title="entry_r" type="long" />
+      <attribute id="11" title="entry_c" type="long" />
+      <attribute id="12" title="exit_r" type="long" />
+      <attribute id="13" title="exit_c" type="long" />
+      <attribute id="14" title="time_out_s" type="double" />
+      <attribute id="15" title="time_scan_s" type="double" />
+      <attribute id="16" title="time_back_s" type="double" />
+      <attribute id="17" title="time_total_s" type="double" />
+      <attribute id="18" title="cruise_msl" type="double" />
+      <attribute id="19" title="scan_step_px" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+      <attribute id="1" title="x" type="double" />
+      <attribute id="2" title="y" type="double" />
+      <attribute id="3" title="cruise_msl" type="double" />
+      <attribute id="4" title="scan_time_s" type="double" />
+      <attribute id="5" title="n_lines" type="long" />
+      <attribute id="6" title="scan_step_px" type="long" />
+      <attribute id="7" title="r" type="long" />
+      <attribute id="8" title="c" type="long" />
+    </attributes>
+    <nodes>
+      <node id="T:1" label="T1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="835156.1550000012" />
+          <attvalue for="2" value="840726.4400817439" />
+          <attvalue for="3" value="638.0" />
+          <attvalue for="4" value="7991.695609232612" />
+          <attvalue for="5" value="76" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:2" label="T2">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="843436.1550000012" />
+          <attvalue for="2" value="844866.4400817439" />
+          <attvalue for="3" value="181.0" />
+          <attvalue for="4" value="113.65318544861066" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:3" label="T3">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="843976.1550000012" />
+          <attvalue for="2" value="843936.4400817439" />
+          <attvalue for="3" value="295.0" />
+          <attvalue for="4" value="180.93681083253617" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:4" label="T4">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="842266.1550000012" />
+          <attvalue for="2" value="843246.4400817439" />
+          <attvalue for="3" value="350.0" />
+          <attvalue for="4" value="294.98005181683646" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:5" label="T5">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="844576.1550000012" />
+          <attvalue for="2" value="842496.4400817439" />
+          <attvalue for="3" value="466.0" />
+          <attvalue for="4" value="431.9779113702811" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:6" label="T6">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="826276.1550000012" />
+          <attvalue for="2" value="842406.4400817439" />
+          <attvalue for="3" value="158.0" />
+          <attvalue for="4" value="428.8127454034764" />
+          <attvalue for="5" value="9" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:7" label="T7">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="841276.1550000012" />
+          <attvalue for="2" value="843066.4400817439" />
+          <attvalue for="3" value="171.0" />
+          <attvalue for="4" value="44.83907949329272" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:8" label="T8">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="845356.1550000012" />
+          <attvalue for="2" value="842526.4400817439" />
+          <attvalue for="3" value="466.0" />
+          <attvalue for="4" value="78.47732828854281" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:9" label="T9">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="845836.1550000012" />
+          <attvalue for="2" value="841866.4400817439" />
+          <attvalue for="3" value="466.0" />
+          <attvalue for="4" value="98.6558284816599" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:10" label="T10">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="843526.1550000012" />
+          <attvalue for="2" value="840756.4400817439" />
+          <attvalue for="3" value="466.0" />
+          <attvalue for="4" value="445.76880776319905" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:11" label="T11">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="834286.1550000012" />
+          <attvalue for="2" value="836706.4400817439" />
+          <attvalue for="3" value="338.0" />
+          <attvalue for="4" value="2.608695652173913" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:12" label="T12">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="851836.1550000012" />
+          <attvalue for="2" value="835656.4400817439" />
+          <attvalue for="3" value="211.0" />
+          <attvalue for="4" value="32.884046805558235" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:13" label="T13">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="855286.1550000012" />
+          <attvalue for="2" value="834906.4400817439" />
+          <attvalue for="3" value="169.0" />
+          <attvalue for="4" value="258.6529433316571" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:14" label="T14">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="851116.1550000012" />
+          <attvalue for="2" value="834576.4400817439" />
+          <attvalue for="3" value="422.0" />
+          <attvalue for="4" value="181.57021178066552" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:15" label="T15">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="847636.1550000012" />
+          <attvalue for="2" value="833646.4400817439" />
+          <attvalue for="3" value="257.0" />
+          <attvalue for="4" value="114.91766940049276" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:16" label="T16">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="845626.1550000012" />
+          <attvalue for="2" value="831456.4400817439" />
+          <attvalue for="3" value="653.0" />
+          <attvalue for="4" value="1120.0102903312259" />
+          <attvalue for="5" value="18" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:18" label="T18">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="849766.1550000012" />
+          <attvalue for="2" value="832206.4400817439" />
+          <attvalue for="3" value="501.0" />
+          <attvalue for="4" value="68.00138088901576" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:19" label="T19">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="848056.1550000012" />
+          <attvalue for="2" value="831966.4400817439" />
+          <attvalue for="3" value="385.0" />
+          <attvalue for="4" value="158.15185899472527" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:20" label="T20">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="852736.1550000012" />
+          <attvalue for="2" value="831996.4400817439" />
+          <attvalue for="3" value="313.0" />
+          <attvalue for="4" value="36.27423870770433" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:21" label="T21">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="854086.1550000012" />
+          <attvalue for="2" value="831336.4400817439" />
+          <attvalue for="3" value="313.0" />
+          <attvalue for="4" value="240.7647743791529" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:23" label="T23">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="856576.1550000012" />
+          <attvalue for="2" value="830706.4400817439" />
+          <attvalue for="3" value="420.0" />
+          <attvalue for="4" value="297.8995401427024" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:24" label="T24">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="837586.1550000012" />
+          <attvalue for="2" value="831216.4400817439" />
+          <attvalue for="3" value="458.0" />
+          <attvalue for="4" value="21.92641262074781" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:25" label="T25">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="852376.1550000012" />
+          <attvalue for="2" value="831096.4400817439" />
+          <attvalue for="3" value="313.0" />
+          <attvalue for="4" value="61.05684740335651" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:26" label="T26">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="836326.1550000012" />
+          <attvalue for="2" value="830406.4400817439" />
+          <attvalue for="3" value="697.0" />
+          <attvalue for="4" value="23.47826086956522" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:27" label="T27">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="846256.1550000012" />
+          <attvalue for="2" value="826746.4400817439" />
+          <attvalue for="3" value="586.0" />
+          <attvalue for="4" value="7275.7629120731735" />
+          <attvalue for="5" value="42" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:28" label="T28">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="845506.1550000012" />
+          <attvalue for="2" value="829476.4400817439" />
+          <attvalue for="3" value="334.0" />
+          <attvalue for="4" value="211.65515391903796" />
+          <attvalue for="5" value="7" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:29" label="T29">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="848536.1550000012" />
+          <attvalue for="2" value="829536.4400817439" />
+          <attvalue for="3" value="449.0" />
+          <attvalue for="4" value="121.66473304809297" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:30" label="T30">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="828586.1550000012" />
+          <attvalue for="2" value="827466.4400817439" />
+          <attvalue for="3" value="752.0" />
+          <attvalue for="4" value="1049.416611611509" />
+          <attvalue for="5" value="17" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:31" label="T31">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="824656.1550000012" />
+          <attvalue for="2" value="828336.4400817439" />
+          <attvalue for="3" value="311.0" />
+          <attvalue for="4" value="228.6561184493403" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:32" label="T32">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="850666.1550000012" />
+          <attvalue for="2" value="827436.4400817439" />
+          <attvalue for="3" value="106.0" />
+          <attvalue for="4" value="50.10835808478096" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:33" label="T33">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="842896.1550000012" />
+          <attvalue for="2" value="827106.4400817439" />
+          <attvalue for="3" value="657.0" />
+          <attvalue for="4" value="197.16152633534534" />
+          <attvalue for="5" value="6" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:35" label="T35">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="840976.1550000012" />
+          <attvalue for="2" value="826896.4400817439" />
+          <attvalue for="3" value="654.0" />
+          <attvalue for="4" value="53.4398644545354" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:36" label="T36">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="840796.1550000012" />
+          <attvalue for="2" value="825216.4400817439" />
+          <attvalue for="3" value="627.0" />
+          <attvalue for="4" value="233.7258387672363" />
+          <attvalue for="5" value="8" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:37" label="T37">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="840016.1550000012" />
+          <attvalue for="2" value="825066.4400817439" />
+          <attvalue for="3" value="627.0" />
+          <attvalue for="4" value="101.84024453393785" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:39" label="T39">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="839416.1550000012" />
+          <attvalue for="2" value="824376.4400817439" />
+          <attvalue for="3" value="627.0" />
+          <attvalue for="4" value="203.70181136457896" />
+          <attvalue for="5" value="5" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:40" label="T40">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="838276.1550000012" />
+          <attvalue for="2" value="824466.4400817439" />
+          <attvalue for="3" value="463.0" />
+          <attvalue for="4" value="5.217391304347826" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:42" label="T42">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="838456.1550000012" />
+          <attvalue for="2" value="824256.4400817439" />
+          <attvalue for="3" value="463.0" />
+          <attvalue for="4" value="2.608695652173913" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:43" label="T43">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="854026.1550000012" />
+          <attvalue for="2" value="823806.4400817439" />
+          <attvalue for="3" value="232.0" />
+          <attvalue for="4" value="67.2425401776669" />
+          <attvalue for="5" value="4" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:44" label="T44">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="855196.1550000012" />
+          <attvalue for="2" value="823866.4400817439" />
+          <attvalue for="3" value="232.0" />
+          <attvalue for="4" value="19.18461382499918" />
+          <attvalue for="5" value="2" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:45" label="T45">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="854176.1550000012" />
+          <attvalue for="2" value="823806.4400817439" />
+          <attvalue for="3" value="232.0" />
+          <attvalue for="4" value="2.608695652173913" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:46" label="T46">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="854506.1550000012" />
+          <attvalue for="2" value="823296.4400817439" />
+          <attvalue for="3" value="232.0" />
+          <attvalue for="4" value="56.69886478550934" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:47" label="T47">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="839866.1550000012" />
+          <attvalue for="2" value="822396.4400817439" />
+          <attvalue for="3" value="652.0" />
+          <attvalue for="4" value="747.8114396464827" />
+          <attvalue for="5" value="11" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:49" label="T49">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="848386.1550000012" />
+          <attvalue for="2" value="816186.4400817439" />
+          <attvalue for="3" value="394.0" />
+          <attvalue for="4" value="2038.9862936446475" />
+          <attvalue for="5" value="29" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:50" label="T50">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="837826.1550000012" />
+          <attvalue for="2" value="811566.4400817439" />
+          <attvalue for="3" value="488.0" />
+          <attvalue for="4" value="1724.9799433851108" />
+          <attvalue for="5" value="24" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:51" label="T51">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="837166.1550000012" />
+          <attvalue for="2" value="810636.4400817439" />
+          <attvalue for="3" value="169.0" />
+          <attvalue for="4" value="75.40467349031303" />
+          <attvalue for="5" value="3" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="T:52" label="T52">
+        <attvalues>
+          <attvalue for="0" value="target" />
+          <attvalue for="1" value="837766.1550000012" />
+          <attvalue for="2" value="809526.4400817439" />
+          <attvalue for="3" value="193.0" />
+          <attvalue for="4" value="3.9130434782608696" />
+          <attvalue for="5" value="1" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="O:333 Java Road, North Point" label="333 Java Road, North Point">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="839506.1550000012" />
+          <attvalue for="2" value="817026.4400817439" />
+          <attvalue for="7" value="993" />
+          <attvalue for="8" value="1276" />
+        </attvalues>
+      </node>
+      <node id="O:130 Hennessy Road, Wan Chai" label="130 Hennessy Road, Wan Chai">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="835846.1550000012" />
+          <attvalue for="2" value="815376.4400817439" />
+          <attvalue for="7" value="1048" />
+          <attvalue for="8" value="1154" />
+        </attvalues>
+      </node>
+      <node id="O:11 Hoi Ting Road, Yau Ma Tei" label="11 Hoi Ting Road, Yau Ma Tei">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="834646.1550000012" />
+          <attvalue for="2" value="819366.4400817439" />
+          <attvalue for="7" value="915" />
+          <attvalue for="8" value="1114" />
+        </attvalues>
+      </node>
+      <node id="O:38 Pier Road, Central" label="38 Pier Road, Central">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="834106.1550000012" />
+          <attvalue for="2" value="816276.4400817439" />
+          <attvalue for="7" value="1018" />
+          <attvalue for="8" value="1096" />
+        </attvalues>
+      </node>
+      <node id="O:3 Pik Fung Road, Fanling" label="3 Pik Fung Road, Fanling">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="832306.1550000012" />
+          <attvalue for="2" value="839436.4400817439" />
+          <attvalue for="7" value="246" />
+          <attvalue for="8" value="1036" />
+        </attvalues>
+      </node>
+      <node id="O:1 Sheung Wo Che Road, Sha Tin" label="1 Sheung Wo Che Road, Sha Tin">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="837286.1550000012" />
+          <attvalue for="2" value="827376.4400817439" />
+          <attvalue for="7" value="648" />
+          <attvalue for="8" value="1202" />
+        </attvalues>
+      </node>
+      <node id="O:34 Chan Man Street, Sai Kung" label="34 Chan Man Street, Sai Kung">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="846076.1550000012" />
+          <attvalue for="2" value="827016.4400817439" />
+          <attvalue for="7" value="660" />
+          <attvalue for="8" value="1495" />
+        </attvalues>
+      </node>
+      <node id="O:1 Ting Kok Road, Tai Po, New Territories" label="1 Ting Kok Road, Tai Po, New Territories">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="834976.1550000012" />
+          <attvalue for="2" value="834606.4400817439" />
+          <attvalue for="7" value="407" />
+          <attvalue for="8" value="1125" />
+        </attvalues>
+      </node>
+      <node id="O:174-208 Castle Peak Road, Tsuen Wan" label="174-208 Castle Peak Road, Tsuen Wan">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="830296.1550000012" />
+          <attvalue for="2" value="825936.4400817439" />
+          <attvalue for="7" value="696" />
+          <attvalue for="8" value="969" />
+        </attvalues>
+      </node>
+      <node id="O:38 Sai Lau Kok Road, Tsuen Wan" label="38 Sai Lau Kok Road, Tsuen Wan">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="829936.1550000012" />
+          <attvalue for="2" value="826146.4400817439" />
+          <attvalue for="7" value="689" />
+          <attvalue for="8" value="957" />
+        </attvalues>
+      </node>
+      <node id="O:1 Tuen Hi Road, Tuen Mun" label="1 Tuen Hi Road, Tuen Mun">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="815476.1550000012" />
+          <attvalue for="2" value="827976.4400817439" />
+          <attvalue for="7" value="628" />
+          <attvalue for="8" value="475" />
+        </attvalues>
+      </node>
+      <node id="O:2 Kiu Lok Square, Yuen Long, New Territories" label="2 Kiu Lok Square, Yuen Long, New Territories">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="820816.1550000012" />
+          <attvalue for="2" value="834036.4400817439" />
+          <attvalue for="7" value="426" />
+          <attvalue for="8" value="653" />
+        </attvalues>
+      </node>
+      <node id="O:2 Yuen Ching Road, Yuen Long" label="2 Yuen Ching Road, Yuen Long">
+        <attvalues>
+          <attvalue for="0" value="origin" />
+          <attvalue for="1" value="821926.1550000012" />
+          <attvalue for="2" value="833766.4400817439" />
+          <attvalue for="7" value="435" />
+          <attvalue for="8" value="690" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="O:11 Hoi Ting Road, Yau Ma Tei" target="T:36" id="0">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="741" />
+          <attvalue for="11" value="1322" />
+          <attvalue for="12" value="741" />
+          <attvalue for="13" value="1322" />
+          <attvalue for="14" value="501.8608695652174" />
+          <attvalue for="15" value="233.7258387672363" />
+          <attvalue for="16" value="501.8608695652174" />
+          <attvalue for="17" value="1237.4475778976712" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:11 Hoi Ting Road, Yau Ma Tei" target="T:37" id="1">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="730" />
+          <attvalue for="11" value="1281" />
+          <attvalue for="12" value="730" />
+          <attvalue for="13" value="1281" />
+          <attvalue for="14" value="460.9304347826087" />
+          <attvalue for="15" value="101.84024453393785" />
+          <attvalue for="16" value="460.9304347826087" />
+          <attvalue for="17" value="1023.7011140991552" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:11 Hoi Ting Road, Yau Ma Tei" target="T:39" id="2">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="761" />
+          <attvalue for="11" value="1265" />
+          <attvalue for="12" value="761" />
+          <attvalue for="13" value="1265" />
+          <attvalue for="14" value="401.4260869565218" />
+          <attvalue for="15" value="203.70181136457896" />
+          <attvalue for="16" value="401.4260869565218" />
+          <attvalue for="17" value="1006.5539852776225" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:11 Hoi Ting Road, Yau Ma Tei" target="T:47" id="3">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="809" />
+          <attvalue for="11" value="1276" />
+          <attvalue for="12" value="809" />
+          <attvalue for="13" value="1276" />
+          <attvalue for="14" value="353.1652173913044" />
+          <attvalue for="15" value="747.8114396464827" />
+          <attvalue for="16" value="353.1652173913044" />
+          <attvalue for="17" value="1454.1418744290913" />
+          <attvalue for="18" value="652.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:3 Pik Fung Road, Fanling" target="T:6" id="4">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="158" />
+          <attvalue for="11" value="844" />
+          <attvalue for="12" value="158" />
+          <attvalue for="13" value="844" />
+          <attvalue for="14" value="530.8173913043479" />
+          <attvalue for="15" value="428.8127454034764" />
+          <attvalue for="16" value="530.8173913043479" />
+          <attvalue for="17" value="1490.4475280121721" />
+          <attvalue for="18" value="158.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:3 Pik Fung Road, Fanling" target="T:26" id="5">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="544" />
+          <attvalue for="11" value="1165" />
+          <attvalue for="12" value="544" />
+          <attvalue for="13" value="1165" />
+          <attvalue for="14" value="1021.3565217391324" />
+          <attvalue for="15" value="23.47826086956522" />
+          <attvalue for="16" value="1021.3565217391324" />
+          <attvalue for="17" value="2066.19130434783" />
+          <attvalue for="18" value="697.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:24" id="6">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="523" />
+          <attvalue for="11" value="1208" />
+          <attvalue for="12" value="523" />
+          <attvalue for="13" value="1208" />
+          <attvalue for="14" value="172.66956521739132" />
+          <attvalue for="15" value="21.92641262074781" />
+          <attvalue for="16" value="172.66956521739132" />
+          <attvalue for="17" value="367.26554305553043" />
+          <attvalue for="18" value="458.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:26" id="7">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="550" />
+          <attvalue for="11" value="1173" />
+          <attvalue for="12" value="550" />
+          <attvalue for="13" value="1173" />
+          <attvalue for="14" value="212.45217391304345" />
+          <attvalue for="15" value="23.47826086956522" />
+          <attvalue for="16" value="212.45217391304345" />
+          <attvalue for="17" value="448.38260869565215" />
+          <attvalue for="18" value="697.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:33" id="8">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="647" />
+          <attvalue for="11" value="1386" />
+          <attvalue for="12" value="647" />
+          <attvalue for="13" value="1386" />
+          <attvalue for="14" value="243.10434782608698" />
+          <attvalue for="15" value="197.16152633534534" />
+          <attvalue for="16" value="243.10434782608698" />
+          <attvalue for="17" value="683.3702219875192" />
+          <attvalue for="18" value="657.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:35" id="9">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1328" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1328" />
+          <attvalue for="14" value="193.09565217391304" />
+          <attvalue for="15" value="53.4398644545354" />
+          <attvalue for="16" value="193.09565217391304" />
+          <attvalue for="17" value="439.63116880236146" />
+          <attvalue for="18" value="654.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:36" id="10">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="699" />
+          <attvalue for="11" value="1322" />
+          <attvalue for="12" value="699" />
+          <attvalue for="13" value="1322" />
+          <attvalue for="14" value="286.0434782608695" />
+          <attvalue for="15" value="233.7258387672363" />
+          <attvalue for="16" value="286.0434782608695" />
+          <attvalue for="17" value="805.8127952889753" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:37" id="11">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="724" />
+          <attvalue for="11" value="1278" />
+          <attvalue for="12" value="724" />
+          <attvalue for="13" value="1278" />
+          <attvalue for="14" value="291.8608695652173" />
+          <attvalue for="15" value="101.84024453393785" />
+          <attvalue for="16" value="291.8608695652173" />
+          <attvalue for="17" value="685.5619836643724" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:39" id="12">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="743" />
+          <attvalue for="11" value="1256" />
+          <attvalue for="12" value="743" />
+          <attvalue for="13" value="1256" />
+          <attvalue for="14" value="309.54782608695643" />
+          <attvalue for="15" value="203.70181136457896" />
+          <attvalue for="16" value="309.54782608695643" />
+          <attvalue for="17" value="822.7974635384918" />
+          <attvalue for="18" value="627.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:42" id="13">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="749" />
+          <attvalue for="11" value="1241" />
+          <attvalue for="12" value="749" />
+          <attvalue for="13" value="1241" />
+          <attvalue for="14" value="306.80869565217375" />
+          <attvalue for="15" value="2.608695652173913" />
+          <attvalue for="16" value="306.80869565217375" />
+          <attvalue for="17" value="616.2260869565214" />
+          <attvalue for="18" value="463.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Sheung Wo Che Road, Sha Tin" target="T:47" id="14">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="779" />
+          <attvalue for="11" value="1273" />
+          <attvalue for="12" value="779" />
+          <attvalue for="13" value="1273" />
+          <attvalue for="14" value="425.47826086956525" />
+          <attvalue for="15" value="747.8114396464827" />
+          <attvalue for="16" value="425.47826086956525" />
+          <attvalue for="17" value="1598.7679613856133" />
+          <attvalue for="18" value="652.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:34 Chan Man Street, Sai Kung" target="T:33" id="15">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1390" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1390" />
+          <attvalue for="14" value="141.8608695652174" />
+          <attvalue for="15" value="197.16152633534534" />
+          <attvalue for="16" value="141.8608695652174" />
+          <attvalue for="17" value="480.88326546578014" />
+          <attvalue for="18" value="657.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:34 Chan Man Street, Sai Kung" target="T:47" id="16">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="821" />
+          <attvalue for="11" value="1305" />
+          <attvalue for="12" value="821" />
+          <attvalue for="13" value="1305" />
+          <attvalue for="14" value="807.0260869565229" />
+          <attvalue for="15" value="747.8114396464827" />
+          <attvalue for="16" value="807.0260869565229" />
+          <attvalue for="17" value="2361.863613559529" />
+          <attvalue for="18" value="652.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Ting Kok Road, Tai Po, New Territories" target="T:11" id="17">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="337" />
+          <attvalue for="11" value="1102" />
+          <attvalue for="12" value="337" />
+          <attvalue for="13" value="1102" />
+          <attvalue for="14" value="157.30434782608694" />
+          <attvalue for="15" value="2.608695652173913" />
+          <attvalue for="16" value="157.30434782608694" />
+          <attvalue for="17" value="317.21739130434776" />
+          <attvalue for="18" value="338.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Ting Kok Road, Tai Po, New Territories" target="T:26" id="18">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="544" />
+          <attvalue for="11" value="1165" />
+          <attvalue for="12" value="544" />
+          <attvalue for="13" value="1165" />
+          <attvalue for="14" value="374.86956521739125" />
+          <attvalue for="15" value="23.47826086956522" />
+          <attvalue for="16" value="374.86956521739125" />
+          <attvalue for="17" value="773.2173913043478" />
+          <attvalue for="18" value="697.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:174-208 Castle Peak Road, Tsuen Wan" target="T:30" id="19">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="689" />
+          <attvalue for="11" value="900" />
+          <attvalue for="12" value="689" />
+          <attvalue for="13" value="900" />
+          <attvalue for="14" value="124.3304347826087" />
+          <attvalue for="15" value="1049.416611611509" />
+          <attvalue for="16" value="124.3304347826087" />
+          <attvalue for="17" value="1298.0774811767267" />
+          <attvalue for="18" value="752.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:174-208 Castle Peak Road, Tsuen Wan" target="T:33" id="20">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1379" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1379" />
+          <attvalue for="14" value="584.8434782608696" />
+          <attvalue for="15" value="197.16152633534534" />
+          <attvalue for="16" value="584.8434782608696" />
+          <attvalue for="17" value="1366.8484828570845" />
+          <attvalue for="18" value="657.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:174-208 Castle Peak Road, Tsuen Wan" target="T:35" id="21">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1328" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1328" />
+          <attvalue for="14" value="518.3217391304347" />
+          <attvalue for="15" value="53.4398644545354" />
+          <attvalue for="16" value="518.3217391304347" />
+          <attvalue for="17" value="1090.0833427154048" />
+          <attvalue for="18" value="654.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:38 Sai Lau Kok Road, Tsuen Wan" target="T:30" id="22">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="689" />
+          <attvalue for="11" value="900" />
+          <attvalue for="12" value="689" />
+          <attvalue for="13" value="900" />
+          <attvalue for="14" value="74.34782608695652" />
+          <attvalue for="15" value="1049.416611611509" />
+          <attvalue for="16" value="74.34782608695652" />
+          <attvalue for="17" value="1198.112263785422" />
+          <attvalue for="18" value="752.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:38 Sai Lau Kok Road, Tsuen Wan" target="T:33" id="23">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1379" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1379" />
+          <attvalue for="14" value="593.1652173913044" />
+          <attvalue for="15" value="197.16152633534534" />
+          <attvalue for="16" value="593.1652173913044" />
+          <attvalue for="17" value="1383.4919611179541" />
+          <attvalue for="18" value="657.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:38 Sai Lau Kok Road, Tsuen Wan" target="T:35" id="24">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="659" />
+          <attvalue for="11" value="1328" />
+          <attvalue for="12" value="659" />
+          <attvalue for="13" value="1328" />
+          <attvalue for="14" value="526.6434782608696" />
+          <attvalue for="15" value="53.4398644545354" />
+          <attvalue for="16" value="526.6434782608696" />
+          <attvalue for="17" value="1106.7268209762747" />
+          <attvalue for="18" value="654.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:1 Tuen Hi Road, Tuen Mun" target="T:30" id="25">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="611" />
+          <attvalue for="11" value="912" />
+          <attvalue for="12" value="611" />
+          <attvalue for="13" value="912" />
+          <attvalue for="14" value="593.9739130434782" />
+          <attvalue for="15" value="1049.416611611509" />
+          <attvalue for="16" value="593.9739130434782" />
+          <attvalue for="17" value="2237.3644376984657" />
+          <attvalue for="18" value="752.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:2 Kiu Lok Square, Yuen Long, New Territories" target="T:6" id="26">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="164" />
+          <attvalue for="11" value="816" />
+          <attvalue for="12" value="164" />
+          <attvalue for="13" value="816" />
+          <attvalue for="14" value="557.9478260869565" />
+          <attvalue for="15" value="428.8127454034764" />
+          <attvalue for="16" value="557.9478260869565" />
+          <attvalue for="17" value="1544.7083975773894" />
+          <attvalue for="18" value="158.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:2 Kiu Lok Square, Yuen Long, New Territories" target="T:30" id="27">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="599" />
+          <attvalue for="11" value="925" />
+          <attvalue for="12" value="599" />
+          <attvalue for="13" value="925" />
+          <attvalue for="14" value="789.2347826086959" />
+          <attvalue for="15" value="1049.416611611509" />
+          <attvalue for="16" value="789.2347826086959" />
+          <attvalue for="17" value="2627.8861768289007" />
+          <attvalue for="18" value="752.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:2 Yuen Ching Road, Yuen Long" target="T:26" id="28">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="544" />
+          <attvalue for="11" value="1165" />
+          <attvalue for="12" value="544" />
+          <attvalue for="13" value="1165" />
+          <attvalue for="14" value="912.9391304347826" />
+          <attvalue for="15" value="23.47826086956522" />
+          <attvalue for="16" value="912.9391304347826" />
+          <attvalue for="17" value="1849.3565217391304" />
+          <attvalue for="18" value="697.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="O:2 Yuen Ching Road, Yuen Long" target="T:30" id="29">
+        <attvalues>
+          <attvalue for="9" value="scan_mission" />
+          <attvalue for="10" value="593" />
+          <attvalue for="11" value="939" />
+          <attvalue for="12" value="593" />
+          <attvalue for="13" value="939" />
+          <attvalue for="14" value="719.8695652173915" />
+          <attvalue for="15" value="1049.416611611509" />
+          <attvalue for="16" value="719.8695652173915" />
+          <attvalue for="17" value="2489.1557420462923" />
+          <attvalue for="18" value="752.0" />
+          <attvalue for="19" value="6" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
